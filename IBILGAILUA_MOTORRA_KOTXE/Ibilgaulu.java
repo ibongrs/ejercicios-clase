@@ -1,0 +1,41 @@
+package Gaia7;
+
+abstract class Ibilgaulu {
+
+	protected Motorra motorra;
+	protected String modelo;
+	protected enum Kolorea{ zuria, beltza, urdina}
+	protected Kolorea kolorea;
+		
+	public abstract String izena();
+	public abstract void piztu();
+	
+	
+	public Ibilgaulu(Motorra motorra, String modelo, Kolorea kolorea) {
+		super();
+		this.motorra = motorra;
+		this.modelo = modelo;
+		this.kolorea = kolorea;
+	}
+
+	public Motorra getMotorra() {
+		return motorra;
+	}
+
+	public void setMotorra(Motorra motorra) {
+		this.motorra = motorra;
+	}
+
+	public String getModelo() {
+		return modelo;
+	}
+
+	public void setModelo(String modelo) {
+		this.modelo = modelo;
+	}
+
+	@Override
+	public String toString() {
+		return "Ibilgaulu [motorra=" + motorra + ", modelo=" + modelo + "]";
+	}	
+}
