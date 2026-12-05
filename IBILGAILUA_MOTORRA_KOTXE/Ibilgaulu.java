@@ -4,13 +4,21 @@ abstract class Ibilgaulu {
 
 	protected Motorra motorra;
 	protected String modelo;
-	protected enum Kolorea{ zuria, beltza, urdina}
+
+	public Kolorea getKolorea() {
+		return kolorea;
+	}
+
+	protected enum Kolorea {
+		zuria, beltza, urdina
+	}
+
 	protected Kolorea kolorea;
-		
+
 	public abstract String izena();
+
 	public abstract void piztu();
-	
-	
+
 	public Ibilgaulu(Motorra motorra, String modelo, Kolorea kolorea) {
 		super();
 		this.motorra = motorra;
@@ -34,8 +42,12 @@ abstract class Ibilgaulu {
 		this.modelo = modelo;
 	}
 
+	public void setKolorea(Kolorea kolorea) {
+		this.kolorea = kolorea;
+	}
+
 	@Override
 	public String toString() {
 		return "Ibilgaulu [motorra=" + motorra + ", modelo=" + modelo + "]";
-	}	
+	}
 }
